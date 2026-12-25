@@ -2,6 +2,10 @@
 
 Forge is Atlassian's platform for building apps that extend its cloud products. A Forge app can add a panel to a Jira work item, display a report on a Confluence page, or run a function when an event occurs. Atlassian hosts and scales the functions you deploy to Forge. Your app's `manifest.yml` defines how it connects to the product and which permissions it requests. [Forge platform overview](https://developer.atlassian.com/platform/forge/introduction/the-forge-platform/)
 
+## Forge apps
+
+- [Focus Roadmap](https://github.com/derekhuether/focus_roadmap) shows Atlassian Focus areas in Jira as a list or board. Repository access is required.
+
 ## What you need to build and test an app
 
 - **An Atlassian account and a scoped API token.** In your account settings, create an API token with scopes and select **Forge** as the app. You'll use your account email and the token to sign in to the CLI.
